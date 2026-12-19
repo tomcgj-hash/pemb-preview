@@ -1,0 +1,1814 @@
+{
+ "title": "prengineeredmetalbuilding.com · 在用素材审核",
+ "site": "https://tomcgj-hash.github.io/pemb-preview/",
+ "total": 55,
+ "items": [
+  {
+   "id": 1,
+   "file": "assets/case-photos/angola-supermarket/hero.webp",
+   "src": "/images/case-photos/angola-supermarket/hero.webp",
+   "cat": "case-photos",
+   "project": "angola-supermarket",
+   "name": "hero.webp",
+   "w": 1122,
+   "h": 708,
+   "kb": 123,
+   "pages": [
+    "/case-studies/"
+   ],
+   "pages_n": 1,
+   "lum": 125,
+   "contrast": 68.2,
+   "sat": 0.31,
+   "flags": [],
+   "page": 21,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p21.webp",
+   "bbox": [
+    659,
+    87,
+    1793,
+    795
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 2,
+   "file": "assets/case-photos/angola-supermarket/photo-4.webp",
+   "src": "/images/case-photos/angola-supermarket/photo-4.webp",
+   "cat": "case-photos",
+   "project": "angola-supermarket",
+   "name": "photo-4.webp",
+   "w": 404,
+   "h": 249,
+   "kb": 20,
+   "pages": [
+    "/steel-building-nigeria/"
+   ],
+   "pages_n": 1,
+   "lum": 142,
+   "contrast": 75.2,
+   "sat": 0.11,
+   "flags": [
+    "小图"
+   ],
+   "page": 21,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p21.webp",
+   "bbox": [
+    1383,
+    904,
+    1787,
+    1153
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 3,
+   "file": "assets/case-photos/audi-exhibition-hall-uruguay/hero.webp",
+   "src": "/images/case-photos/audi-exhibition-hall-uruguay/hero.webp",
+   "cat": "case-photos",
+   "project": "audi-exhibition-hall-uruguay",
+   "name": "hero.webp",
+   "w": 1123,
+   "h": 701,
+   "kb": 74,
+   "pages": [
+    "//",
+    "/case-studies/",
+    "/space-frame/",
+    "/steel-exhibition-hall/",
+    "/steel-showroom/"
+   ],
+   "pages_n": 5,
+   "lum": 132,
+   "contrast": 54.8,
+   "sat": 0.25,
+   "flags": [
+    "含第三方品牌/招牌"
+   ],
+   "page": 14,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p14.webp",
+   "bbox": [
+    649,
+    102,
+    1784,
+    803
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 940,
+    "dy": 0
+   }
+  },
+  {
+   "id": 4,
+   "file": "assets/case-photos/audi-exhibition-hall-uruguay/photo-2.webp",
+   "src": "/images/case-photos/audi-exhibition-hall-uruguay/photo-2.webp",
+   "cat": "case-photos",
+   "project": "audi-exhibition-hall-uruguay",
+   "name": "photo-2.webp",
+   "w": 399,
+   "h": 246,
+   "kb": 10,
+   "pages": [
+    "//",
+    "/steel-frame-building/"
+   ],
+   "pages_n": 2,
+   "lum": 145,
+   "contrast": 49.7,
+   "sat": 0.15,
+   "flags": [
+    "小图",
+    "含第三方品牌/招牌"
+   ],
+   "page": 14,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p14.webp",
+   "bbox": [
+    479,
+    911,
+    878,
+    1157
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 5,
+   "file": "assets/case-photos/bacolod-warehouse-multi-purpose/hero.webp",
+   "src": "/images/case-photos/bacolod-warehouse-multi-purpose/hero.webp",
+   "cat": "case-photos",
+   "project": "bacolod-warehouse-multi-purpose",
+   "name": "hero.webp",
+   "w": 1105,
+   "h": 718,
+   "kb": 104,
+   "pages": [
+    "//",
+    "/case-studies/",
+    "/steel-building-indonesia/",
+    "/steel-building-kenya/",
+    "/steel-building-philippines/",
+    "/steel-warehouse/"
+   ],
+   "pages_n": 6,
+   "lum": 122,
+   "contrast": 54.3,
+   "sat": 0.32,
+   "flags": [],
+   "page": 9,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p09.webp",
+   "bbox": [
+    668,
+    87,
+    1785,
+    805
+   ],
+   "match": 0.998,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 6,
+   "file": "assets/case-photos/bacolod-warehouse-multi-purpose/photo-1.webp",
+   "src": "/images/case-photos/bacolod-warehouse-multi-purpose/photo-1.webp",
+   "cat": "case-photos",
+   "project": "bacolod-warehouse-multi-purpose",
+   "name": "photo-1.webp",
+   "w": 554,
+   "h": 292,
+   "kb": 29,
+   "pages": [
+    "/steel-vs-concrete-building/"
+   ],
+   "pages_n": 1,
+   "lum": 121,
+   "contrast": 81.4,
+   "sat": 0.18,
+   "flags": [
+    "小图"
+   ],
+   "page": 9,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p09.webp",
+   "bbox": [
+    77,
+    866,
+    631,
+    1158
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 7,
+   "file": "assets/case-photos/bacolod-warehouse-multi-purpose/photo-2.webp",
+   "src": "/images/case-photos/bacolod-warehouse-multi-purpose/photo-2.webp",
+   "cat": "case-photos",
+   "project": "bacolod-warehouse-multi-purpose",
+   "name": "photo-2.webp",
+   "w": 557,
+   "h": 292,
+   "kb": 27,
+   "pages": [
+    "/steel-structure-building/"
+   ],
+   "pages_n": 1,
+   "lum": 114,
+   "contrast": 72.1,
+   "sat": 0.13,
+   "flags": [
+    "小图"
+   ],
+   "page": 9,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p09.webp",
+   "bbox": [
+    659,
+    866,
+    1228,
+    1158
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 8,
+   "file": "assets/case-photos/costa-rica-supermarket/hero.webp",
+   "src": "/images/case-photos/costa-rica-supermarket/hero.webp",
+   "cat": "case-photos",
+   "project": "costa-rica-supermarket",
+   "name": "hero.webp",
+   "w": 1087,
+   "h": 708,
+   "kb": 96,
+   "pages": [
+    "//",
+    "/case-studies/",
+    "/steel-supermarket/"
+   ],
+   "pages_n": 3,
+   "lum": 118,
+   "contrast": 66.4,
+   "sat": 0.18,
+   "flags": [],
+   "page": 22,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p22.webp",
+   "bbox": [
+    662,
+    90,
+    1761,
+    798
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 9,
+   "file": "assets/case-photos/exhibition-hall-aruba/hero.webp",
+   "src": "/images/case-photos/exhibition-hall-aruba/hero.webp",
+   "cat": "case-photos",
+   "project": "exhibition-hall-aruba",
+   "name": "hero.webp",
+   "w": 1116,
+   "h": 705,
+   "kb": 55,
+   "pages": [
+    "/case-studies/",
+    "/steel-supermarket/"
+   ],
+   "pages_n": 2,
+   "lum": 123,
+   "contrast": 50.4,
+   "sat": 0.28,
+   "flags": [
+    "含第三方品牌/招牌"
+   ],
+   "page": 17,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p17.webp",
+   "bbox": [
+    668,
+    90,
+    1784,
+    795
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 10,
+   "file": "assets/case-photos/exhibition-hall-aruba/photo-1.webp",
+   "src": "/images/case-photos/exhibition-hall-aruba/photo-1.webp",
+   "cat": "case-photos",
+   "project": "exhibition-hall-aruba",
+   "name": "photo-1.webp",
+   "w": 405,
+   "h": 247,
+   "kb": 12,
+   "pages": [
+    "/steel-building-vietnam/"
+   ],
+   "pages_n": 1,
+   "lum": 156,
+   "contrast": 55.6,
+   "sat": 0.14,
+   "flags": [
+    "小图",
+    "含第三方品牌/招牌"
+   ],
+   "page": 17,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p17.webp",
+   "bbox": [
+    73,
+    906,
+    478,
+    1153
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 11,
+   "file": "assets/case-photos/exhibition-hall-brazil/hero.webp",
+   "src": "/images/case-photos/exhibition-hall-brazil/hero.webp",
+   "cat": "case-photos",
+   "project": "exhibition-hall-brazil",
+   "name": "hero.webp",
+   "w": 1128,
+   "h": 702,
+   "kb": 73,
+   "pages": [
+    "/case-studies/",
+    "/steel-truss/"
+   ],
+   "pages_n": 2,
+   "lum": 134,
+   "contrast": 58.8,
+   "sat": 0.22,
+   "flags": [
+    "含第三方品牌/招牌"
+   ],
+   "page": 15,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p15.webp",
+   "bbox": [
+    647,
+    100,
+    1787,
+    802
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 12,
+   "file": "assets/case-photos/exhibition-hall-brazil/photo-1-a.webp",
+   "src": "/images/case-photos/exhibition-hall-brazil/photo-1-a.webp",
+   "cat": "case-photos",
+   "project": "exhibition-hall-brazil",
+   "name": "photo-1-a.webp",
+   "w": 399,
+   "h": 249,
+   "kb": 8,
+   "pages": [
+    "/space-frame/"
+   ],
+   "pages_n": 1,
+   "lum": 135,
+   "contrast": 55.2,
+   "sat": 0.16,
+   "flags": [
+    "小图",
+    "含第三方品牌/招牌"
+   ],
+   "page": 15,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p15.webp",
+   "bbox": [
+    982,
+    909,
+    1384,
+    1158
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 13,
+   "file": "assets/case-photos/exhibition-hall-brazil/photo-3.webp",
+   "src": "/images/case-photos/exhibition-hall-brazil/photo-3.webp",
+   "cat": "case-photos",
+   "project": "exhibition-hall-brazil",
+   "name": "photo-3.webp",
+   "w": 403,
+   "h": 246,
+   "kb": 16,
+   "pages": [
+    "/steel-exhibition-hall/"
+   ],
+   "pages_n": 1,
+   "lum": 104,
+   "contrast": 62.1,
+   "sat": 0.24,
+   "flags": [
+    "小图",
+    "含第三方品牌/招牌"
+   ],
+   "page": 15,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p15.webp",
+   "bbox": [
+    490,
+    911,
+    893,
+    1157
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 14,
+   "file": "assets/case-photos/hangar-australia/hero.webp",
+   "src": "/images/case-photos/hangar-australia/hero.webp",
+   "cat": "case-photos",
+   "project": "hangar-australia",
+   "name": "hero.webp",
+   "w": 1080,
+   "h": 707,
+   "kb": 58,
+   "pages": [
+    "//",
+    "/case-studies/",
+    "/clear-span-steel-building/",
+    "/steel-hangar/"
+   ],
+   "pages_n": 4,
+   "lum": 102,
+   "contrast": 59.8,
+   "sat": 0.08,
+   "flags": [
+    "近乎无色"
+   ],
+   "page": 18,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p18.webp",
+   "bbox": [
+    664,
+    87,
+    1744,
+    794
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 15,
+   "file": "assets/case-photos/hangar-australia/photo-1-a.webp",
+   "src": "/images/case-photos/hangar-australia/photo-1-a.webp",
+   "cat": "case-photos",
+   "project": "hangar-australia",
+   "name": "photo-1-a.webp",
+   "w": 404,
+   "h": 252,
+   "kb": 18,
+   "pages": [
+    "/clear-span-vs-column/"
+   ],
+   "pages_n": 1,
+   "lum": 130,
+   "contrast": 52.6,
+   "sat": 0.36,
+   "flags": [
+    "小图"
+   ],
+   "page": 18,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p18.webp",
+   "bbox": [
+    73,
+    906,
+    480,
+    1158
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 16,
+   "file": "assets/case-photos/hangar-niger/hero.webp",
+   "src": "/images/case-photos/hangar-niger/hero.webp",
+   "cat": "case-photos",
+   "project": "hangar-niger",
+   "name": "hero.webp",
+   "w": 1084,
+   "h": 711,
+   "kb": 31,
+   "pages": [
+    "//",
+    "/case-studies/",
+    "/steel-hangar/"
+   ],
+   "pages_n": 3,
+   "lum": 134,
+   "contrast": 76.2,
+   "sat": 0.09,
+   "flags": [
+    "近乎无色"
+   ],
+   "page": 19,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p19.webp",
+   "bbox": [
+    668,
+    87,
+    1752,
+    798
+   ],
+   "match": 1.0
+  },
+  {
+   "id": 17,
+   "file": "assets/case-photos/hangar-niger/photo-1.webp",
+   "src": "/images/case-photos/hangar-niger/photo-1.webp",
+   "cat": "case-photos",
+   "project": "hangar-niger",
+   "name": "photo-1.webp",
+   "w": 403,
+   "h": 248,
+   "kb": 6,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 129,
+   "contrast": 47.2,
+   "sat": 0.18,
+   "flags": [
+    "小图"
+   ],
+   "page": 19,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p19.webp",
+   "bbox": [
+    77,
+    909,
+    480,
+    1157
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 18,
+   "file": "assets/case-photos/hangar-niger/photo-2.webp",
+   "src": "/images/case-photos/hangar-niger/photo-2.webp",
+   "cat": "case-photos",
+   "project": "hangar-niger",
+   "name": "photo-2.webp",
+   "w": 406,
+   "h": 248,
+   "kb": 6,
+   "pages": [
+    "//",
+    "/clear-span-steel-building/"
+   ],
+   "pages_n": 2,
+   "lum": 151,
+   "contrast": 58.0,
+   "sat": 0.06,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 19,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p19.webp",
+   "bbox": [
+    481,
+    909,
+    887,
+    1157
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 19,
+   "file": "assets/case-photos/hangar-niger/photo-3.webp",
+   "src": "/images/case-photos/hangar-niger/photo-3.webp",
+   "cat": "case-photos",
+   "project": "hangar-niger",
+   "name": "photo-3.webp",
+   "w": 402,
+   "h": 248,
+   "kb": 15,
+   "pages": [
+    "/steel-building-kit/"
+   ],
+   "pages_n": 1,
+   "lum": 140,
+   "contrast": 34.0,
+   "sat": 0.12,
+   "flags": [
+    "小图"
+   ],
+   "page": 19,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p19.webp",
+   "bbox": [
+    979,
+    910,
+    1381,
+    1158
+   ],
+   "match": 0.995
+  },
+  {
+   "id": 20,
+   "file": "assets/case-photos/hangar-niger/photo-4.webp",
+   "src": "/images/case-photos/hangar-niger/photo-4.webp",
+   "cat": "case-photos",
+   "project": "hangar-niger",
+   "name": "photo-4.webp",
+   "w": 405,
+   "h": 248,
+   "kb": 12,
+   "pages": [
+    "/steel-building-uae/"
+   ],
+   "pages_n": 1,
+   "lum": 137,
+   "contrast": 45.3,
+   "sat": 0.08,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 19,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p19.webp",
+   "bbox": [
+    1386,
+    910,
+    1791,
+    1158
+   ],
+   "match": 0.998
+  },
+  {
+   "id": 21,
+   "file": "assets/case-photos/libo-automobile-industrial-park/hero.webp",
+   "src": "/images/case-photos/libo-automobile-industrial-park/hero.webp",
+   "cat": "case-photos",
+   "project": "libo-automobile-industrial-park",
+   "name": "hero.webp",
+   "w": 1118,
+   "h": 710,
+   "kb": 92,
+   "pages": [
+    "//",
+    "/case-studies/",
+    "/industrial-steel-building/",
+    "/steel-building-south-africa/",
+    "/steel-building-uae/",
+    "/steel-frame-building/",
+    "/steel-workshop/"
+   ],
+   "pages_n": 7,
+   "lum": 130,
+   "contrast": 54.8,
+   "sat": 0.39,
+   "flags": [],
+   "page": 13,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p13.webp",
+   "bbox": [
+    659,
+    97,
+    1789,
+    807
+   ],
+   "match": 0.998,
+   "seam_fixed": {
+    "seam_x": 934,
+    "dy": 0
+   }
+  },
+  {
+   "id": 22,
+   "file": "assets/case-photos/libo-automobile-industrial-park/photo-1.webp",
+   "src": "/images/case-photos/libo-automobile-industrial-park/photo-1.webp",
+   "cat": "case-photos",
+   "project": "libo-automobile-industrial-park",
+   "name": "photo-1.webp",
+   "w": 410,
+   "h": 254,
+   "kb": 21,
+   "pages": [
+    "//",
+    "/steel-building-saudi-arabia/"
+   ],
+   "pages_n": 2,
+   "lum": 137,
+   "contrast": 56.1,
+   "sat": 0.25,
+   "flags": [
+    "小图"
+   ],
+   "page": 13,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p13.webp",
+   "bbox": [
+    75,
+    904,
+    485,
+    1158
+   ],
+   "match": 0.998
+  },
+  {
+   "id": 23,
+   "file": "assets/case-photos/libo-automobile-industrial-park/photo-2.webp",
+   "src": "/images/case-photos/libo-automobile-industrial-park/photo-2.webp",
+   "cat": "case-photos",
+   "project": "libo-automobile-industrial-park",
+   "name": "photo-2.webp",
+   "w": 412,
+   "h": 256,
+   "kb": 21,
+   "pages": [
+    "/pre-engineered-metal-building-price/"
+   ],
+   "pages_n": 1,
+   "lum": 123,
+   "contrast": 58.9,
+   "sat": 0.41,
+   "flags": [
+    "小图"
+   ],
+   "page": 13,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p13.webp",
+   "bbox": [
+    485,
+    901,
+    897,
+    1157
+   ],
+   "match": 0.998
+  },
+  {
+   "id": 24,
+   "file": "assets/case-photos/libo-automobile-industrial-park/photo-3.webp",
+   "src": "/images/case-photos/libo-automobile-industrial-park/photo-3.webp",
+   "cat": "case-photos",
+   "project": "libo-automobile-industrial-park",
+   "name": "photo-3.webp",
+   "w": 412,
+   "h": 258,
+   "kb": 19,
+   "pages": [
+    "/steel-building-indonesia/"
+   ],
+   "pages_n": 1,
+   "lum": 142,
+   "contrast": 66.5,
+   "sat": 0.35,
+   "flags": [
+    "小图"
+   ],
+   "page": 13,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p13.webp",
+   "bbox": [
+    967,
+    901,
+    1379,
+    1159
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 25,
+   "file": "assets/case-photos/libo-automobile-industrial-park/photo-4.webp",
+   "src": "/images/case-photos/libo-automobile-industrial-park/photo-4.webp",
+   "cat": "case-photos",
+   "project": "libo-automobile-industrial-park",
+   "name": "photo-4.webp",
+   "w": 408,
+   "h": 257,
+   "kb": 24,
+   "pages": [
+    "/industrial-steel-building/"
+   ],
+   "pages_n": 1,
+   "lum": 127,
+   "contrast": 59.6,
+   "sat": 0.36,
+   "flags": [
+    "小图"
+   ],
+   "page": 13,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p13.webp",
+   "bbox": [
+    1381,
+    901,
+    1789,
+    1158
+   ],
+   "match": 0.998
+  },
+  {
+   "id": 26,
+   "file": "assets/case-photos/manila-warehouse-cattle-shed/hero.webp",
+   "src": "/images/case-photos/manila-warehouse-cattle-shed/hero.webp",
+   "cat": "case-photos",
+   "project": "manila-warehouse-cattle-shed",
+   "name": "hero.webp",
+   "w": 1109,
+   "h": 717,
+   "kb": 35,
+   "pages": [
+    "/case-studies/",
+    "/cattle-shed/",
+    "/poultry-shed/",
+    "/steel-building-philippines/"
+   ],
+   "pages_n": 4,
+   "lum": 138,
+   "contrast": 52.3,
+   "sat": 0.31,
+   "flags": [],
+   "page": 10,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p10.webp",
+   "bbox": [
+    666,
+    90,
+    1787,
+    807
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 930,
+    "dy": 0
+   }
+  },
+  {
+   "id": 27,
+   "file": "assets/case-photos/manila-warehouse-cattle-shed/photo-1.webp",
+   "src": "/images/case-photos/manila-warehouse-cattle-shed/photo-1.webp",
+   "cat": "case-photos",
+   "project": "manila-warehouse-cattle-shed",
+   "name": "photo-1.webp",
+   "w": 558,
+   "h": 291,
+   "kb": 27,
+   "pages": [
+    "/steel-building-kenya/"
+   ],
+   "pages_n": 1,
+   "lum": 136,
+   "contrast": 62.6,
+   "sat": 0.24,
+   "flags": [
+    "小图"
+   ],
+   "page": 10,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p10.webp",
+   "bbox": [
+    66,
+    867,
+    624,
+    1158
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 28,
+   "file": "assets/case-photos/manila-warehouse-cattle-shed/photo-2.webp",
+   "src": "/images/case-photos/manila-warehouse-cattle-shed/photo-2.webp",
+   "cat": "case-photos",
+   "project": "manila-warehouse-cattle-shed",
+   "name": "photo-2.webp",
+   "w": 561,
+   "h": 292,
+   "kb": 21,
+   "pages": [
+    "//",
+    "/cattle-shed/"
+   ],
+   "pages_n": 2,
+   "lum": 144,
+   "contrast": 62.0,
+   "sat": 0.37,
+   "flags": [
+    "小图"
+   ],
+   "page": 10,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p10.webp",
+   "bbox": [
+    657,
+    866,
+    1230,
+    1158
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 930,
+    "dy": 0
+   }
+  },
+  {
+   "id": 29,
+   "file": "assets/case-photos/manila-warehouse-cattle-shed/photo-3.webp",
+   "src": "/images/case-photos/manila-warehouse-cattle-shed/photo-3.webp",
+   "cat": "case-photos",
+   "project": "manila-warehouse-cattle-shed",
+   "name": "photo-3.webp",
+   "w": 541,
+   "h": 287,
+   "kb": 24,
+   "pages": [
+    "/poultry-shed/"
+   ],
+   "pages_n": 1,
+   "lum": 115,
+   "contrast": 67.6,
+   "sat": 0.31,
+   "flags": [
+    "小图"
+   ],
+   "page": 10,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p10.webp",
+   "bbox": [
+    1246,
+    871,
+    1787,
+    1158
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 30,
+   "file": "assets/case-photos/qingdao-haijia-machinery-plant/hero.webp",
+   "src": "/images/case-photos/qingdao-haijia-machinery-plant/hero.webp",
+   "cat": "case-photos",
+   "project": "qingdao-haijia-machinery-plant",
+   "name": "hero.webp",
+   "w": 1160,
+   "h": 707,
+   "kb": 69,
+   "pages": [
+    "//",
+    "/case-studies/",
+    "/crane-beam/",
+    "/portal-frame-building/",
+    "/roof-purlins/",
+    "/steel-building-saudi-arabia/",
+    "/steel-building-vietnam/"
+   ],
+   "pages_n": 7,
+   "lum": 148,
+   "contrast": 61.1,
+   "sat": 0.11,
+   "flags": [],
+   "page": 11,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p11.webp",
+   "bbox": [
+    612,
+    93,
+    1784,
+    800
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 31,
+   "file": "assets/case-photos/qingdao-haijia-machinery-plant/photo-1.webp",
+   "src": "/images/case-photos/qingdao-haijia-machinery-plant/photo-1.webp",
+   "cat": "case-photos",
+   "project": "qingdao-haijia-machinery-plant",
+   "name": "photo-1.webp",
+   "w": 401,
+   "h": 250,
+   "kb": 29,
+   "pages": [
+    "/steel-building-south-africa/"
+   ],
+   "pages_n": 1,
+   "lum": 147,
+   "contrast": 81.6,
+   "sat": 0.05,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 11,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p11.webp",
+   "bbox": [
+    75,
+    908,
+    476,
+    1158
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 32,
+   "file": "assets/case-photos/qingdao-haijia-machinery-plant/photo-2.webp",
+   "src": "/images/case-photos/qingdao-haijia-machinery-plant/photo-2.webp",
+   "cat": "case-photos",
+   "project": "qingdao-haijia-machinery-plant",
+   "name": "photo-2.webp",
+   "w": 401,
+   "h": 249,
+   "kb": 38,
+   "pages": [
+    "//",
+    "/crane-beam/"
+   ],
+   "pages_n": 2,
+   "lum": 127,
+   "contrast": 58.2,
+   "sat": 0.16,
+   "flags": [
+    "小图"
+   ],
+   "page": 11,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p11.webp",
+   "bbox": [
+    475,
+    909,
+    876,
+    1158
+   ],
+   "match": 0.997
+  },
+  {
+   "id": 33,
+   "file": "assets/case-photos/qingdao-haijia-machinery-plant/photo-3.webp",
+   "src": "/images/case-photos/qingdao-haijia-machinery-plant/photo-3.webp",
+   "cat": "case-photos",
+   "project": "qingdao-haijia-machinery-plant",
+   "name": "photo-3.webp",
+   "w": 401,
+   "h": 250,
+   "kb": 24,
+   "pages": [
+    "//",
+    "/steel-workshop/"
+   ],
+   "pages_n": 2,
+   "lum": 121,
+   "contrast": 64.2,
+   "sat": 0.05,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 11,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p11.webp",
+   "bbox": [
+    986,
+    909,
+    1387,
+    1159
+   ],
+   "match": 0.998
+  },
+  {
+   "id": 34,
+   "file": "assets/case-photos/qingdao-haijia-machinery-plant/photo-4.webp",
+   "src": "/images/case-photos/qingdao-haijia-machinery-plant/photo-4.webp",
+   "cat": "case-photos",
+   "project": "qingdao-haijia-machinery-plant",
+   "name": "photo-4.webp",
+   "w": 396,
+   "h": 248,
+   "kb": 12,
+   "pages": [
+    "/steel-warehouse/"
+   ],
+   "pages_n": 1,
+   "lum": 138,
+   "contrast": 54.0,
+   "sat": 0.19,
+   "flags": [
+    "小图"
+   ],
+   "page": 11,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p11.webp",
+   "bbox": [
+    1388,
+    910,
+    1784,
+    1158
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 35,
+   "file": "assets/case-photos/santiago-mall-panama/hero.webp",
+   "src": "/images/case-photos/santiago-mall-panama/hero.webp",
+   "cat": "case-photos",
+   "project": "santiago-mall-panama",
+   "name": "hero.webp",
+   "w": 1102,
+   "h": 705,
+   "kb": 130,
+   "pages": [
+    "/case-studies/"
+   ],
+   "pages_n": 1,
+   "lum": 134,
+   "contrast": 52.4,
+   "sat": 0.24,
+   "flags": [],
+   "page": 20,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p20.webp",
+   "bbox": [
+    670,
+    90,
+    1784,
+    795
+   ],
+   "match": 0.998,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 36,
+   "file": "assets/case-photos/showroom-netherlands/hero.webp",
+   "src": "/images/case-photos/showroom-netherlands/hero.webp",
+   "cat": "case-photos",
+   "project": "showroom-netherlands",
+   "name": "hero.webp",
+   "w": 1111,
+   "h": 708,
+   "kb": 103,
+   "pages": [
+    "//",
+    "/case-studies/"
+   ],
+   "pages_n": 2,
+   "lum": 128,
+   "contrast": 59.4,
+   "sat": 0.42,
+   "flags": [
+    "含第三方品牌/招牌"
+   ],
+   "page": 16,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p16.webp",
+   "bbox": [
+    661,
+    87,
+    1784,
+    795
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 935,
+    "dy": 0
+   }
+  },
+  {
+   "id": 37,
+   "file": "assets/case-photos/showroom-netherlands/photo-1.webp",
+   "src": "/images/case-photos/showroom-netherlands/photo-1.webp",
+   "cat": "case-photos",
+   "project": "showroom-netherlands",
+   "name": "photo-1.webp",
+   "w": 405,
+   "h": 247,
+   "kb": 15,
+   "pages": [
+    "/steel-showroom/"
+   ],
+   "pages_n": 1,
+   "lum": 148,
+   "contrast": 68.7,
+   "sat": 0.15,
+   "flags": [
+    "小图",
+    "含第三方品牌/招牌"
+   ],
+   "page": 16,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p16.webp",
+   "bbox": [
+    75,
+    906,
+    480,
+    1153
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 38,
+   "file": "assets/case-photos/showroom-netherlands/photo-2.webp",
+   "src": "/images/case-photos/showroom-netherlands/photo-2.webp",
+   "cat": "case-photos",
+   "project": "showroom-netherlands",
+   "name": "photo-2.webp",
+   "w": 395,
+   "h": 252,
+   "kb": 10,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 171,
+   "contrast": 49.0,
+   "sat": 0.16,
+   "flags": [
+    "小图",
+    "含第三方品牌/招牌"
+   ],
+   "page": 16,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p16.webp",
+   "bbox": [
+    492,
+    904,
+    887,
+    1156
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 39,
+   "file": "assets/case-photos/weifang-condiment-plant/photo-3-a.webp",
+   "src": "/images/case-photos/weifang-condiment-plant/photo-3-a.webp",
+   "cat": "case-photos",
+   "project": "weifang-condiment-plant",
+   "name": "photo-3-a.webp",
+   "w": 398,
+   "h": 255,
+   "kb": 6,
+   "pages": [
+    "/case-studies/"
+   ],
+   "pages_n": 1,
+   "lum": 168,
+   "contrast": 39.9,
+   "sat": 0.21,
+   "flags": [
+    "小图"
+   ],
+   "page": 12,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p12.webp",
+   "bbox": [
+    982,
+    904,
+    1383,
+    1159
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 40,
+   "file": "assets/structure-systems/building-frame-scheme.webp",
+   "src": "/images/structure-systems/building-frame-scheme.webp",
+   "cat": "structure-systems",
+   "project": "",
+   "name": "building-frame-scheme.webp",
+   "w": 252,
+   "h": 165,
+   "kb": 7,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 150,
+   "contrast": 67.6,
+   "sat": 0.12,
+   "flags": [
+    "小图"
+   ],
+   "page": 3,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p03.webp",
+   "bbox": [
+    995,
+    427,
+    1247,
+    592
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 41,
+   "file": "assets/structure-systems/grid-node.webp",
+   "src": "/images/structure-systems/grid-node.webp",
+   "cat": "structure-systems",
+   "project": "",
+   "name": "grid-node.webp",
+   "w": 189,
+   "h": 175,
+   "kb": 4,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 144,
+   "contrast": 69.6,
+   "sat": 0.07,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 3,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p03.webp",
+   "bbox": [
+    1420,
+    945,
+    1609,
+    1120
+   ],
+   "match": 1.0
+  },
+  {
+   "id": 42,
+   "file": "assets/structure-systems/grid-scheme.webp",
+   "src": "/images/structure-systems/grid-scheme.webp",
+   "cat": "structure-systems",
+   "project": "",
+   "name": "grid-scheme.webp",
+   "w": 252,
+   "h": 170,
+   "kb": 15,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 196,
+   "contrast": 48.4,
+   "sat": 0.02,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 3,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p03.webp",
+   "bbox": [
+    997,
+    947,
+    1249,
+    1117
+   ],
+   "match": 0.997
+  },
+  {
+   "id": 43,
+   "file": "assets/structure-systems/portal-frame-node.webp",
+   "src": "/images/structure-systems/portal-frame-node.webp",
+   "cat": "structure-systems",
+   "project": "",
+   "name": "portal-frame-node.webp",
+   "w": 197,
+   "h": 183,
+   "kb": 4,
+   "pages": [
+    "/roof-purlins/"
+   ],
+   "pages_n": 1,
+   "lum": 220,
+   "contrast": 58.6,
+   "sat": 0.1,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 3,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p03.webp",
+   "bbox": [
+    1418,
+    155,
+    1615,
+    338
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 44,
+   "file": "assets/structure-systems/portal-frame-scheme.webp",
+   "src": "/images/structure-systems/portal-frame-scheme.webp",
+   "cat": "structure-systems",
+   "project": "",
+   "name": "portal-frame-scheme.webp",
+   "w": 252,
+   "h": 160,
+   "kb": 10,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 166,
+   "contrast": 54.0,
+   "sat": 0.16,
+   "flags": [
+    "小图"
+   ],
+   "page": 3,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p03.webp",
+   "bbox": [
+    995,
+    167,
+    1247,
+    327
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 45,
+   "file": "assets/structure-systems/truss-scheme.webp",
+   "src": "/images/structure-systems/truss-scheme.webp",
+   "cat": "structure-systems",
+   "project": "",
+   "name": "truss-scheme.webp",
+   "w": 258,
+   "h": 172,
+   "kb": 8,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 145,
+   "contrast": 62.9,
+   "sat": 0.22,
+   "flags": [
+    "小图"
+   ],
+   "page": 3,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p03.webp",
+   "bbox": [
+    995,
+    685,
+    1253,
+    857
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 46,
+   "file": "assets/panels/wall-panel-04.webp",
+   "src": "/images/panels/wall-panel-04.webp",
+   "cat": "panels",
+   "project": "",
+   "name": "wall-panel-04.webp",
+   "w": 242,
+   "h": 190,
+   "kb": 3,
+   "pages": [
+    "//",
+    "/wall-panels/"
+   ],
+   "pages_n": 2,
+   "lum": 224,
+   "contrast": 47.9,
+   "sat": 0.05,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 6,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p06.webp",
+   "bbox": [
+    324,
+    603,
+    566,
+    793
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 47,
+   "file": "assets/panels/wall-panel-07.webp",
+   "src": "/images/panels/wall-panel-07.webp",
+   "cat": "panels",
+   "project": "",
+   "name": "wall-panel-07.webp",
+   "w": 260,
+   "h": 174,
+   "kb": 2,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 228,
+   "contrast": 42.0,
+   "sat": 0.01,
+   "flags": [
+    "小图",
+    "近乎无色"
+   ],
+   "page": 6,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p06.webp",
+   "bbox": [
+    597,
+    620,
+    857,
+    794
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 48,
+   "file": "assets/diagrams/section-opener-members.webp",
+   "src": "/images/diagrams/section-opener-members.webp",
+   "cat": "diagrams",
+   "project": "",
+   "name": "section-opener-members.webp",
+   "w": 1210,
+   "h": 432,
+   "kb": 74,
+   "pages": [
+    "//",
+    "/components/",
+    "/metal-building-vs-steel-building/",
+    "/steel-truss/"
+   ],
+   "pages_n": 4,
+   "lum": 134,
+   "contrast": 73.4,
+   "sat": 0.24,
+   "flags": [
+    "超宽横图"
+   ],
+   "page": 5,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p05.webp",
+   "bbox": [
+    550,
+    52,
+    1772,
+    484
+   ],
+   "match": 0.999,
+   "seam_fixed": {
+    "seam_x": 936,
+    "dy": 0
+   }
+  },
+  {
+   "id": 49,
+   "file": "assets/diagrams/section-opener-panel-profiles.webp",
+   "src": "/images/diagrams/section-opener-panel-profiles.webp",
+   "cat": "diagrams",
+   "project": "",
+   "name": "section-opener-panel-profiles.webp",
+   "w": 864,
+   "h": 405,
+   "kb": 71,
+   "pages": [
+    "/steel-structure-building/",
+    "/wall-panels/"
+   ],
+   "pages_n": 2,
+   "lum": 132,
+   "contrast": 47.0,
+   "sat": 0.38,
+   "flags": [
+    "超宽横图"
+   ],
+   "page": 6,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p06.webp",
+   "bbox": [
+    957,
+    58,
+    1821,
+    463
+   ],
+   "match": 1.0
+  },
+  {
+   "id": 50,
+   "file": "assets/diagrams/steel-building-components-labelled.webp",
+   "src": "/images/diagrams/steel-building-components-labelled.webp",
+   "cat": "diagrams",
+   "project": "",
+   "name": "steel-building-components-labelled.webp",
+   "w": 1871,
+   "h": 1261,
+   "kb": 198,
+   "pages": [
+    "//",
+    "/components/",
+    "/pemb-vs-prefab/",
+    "/portal-frame-building/"
+   ],
+   "pages_n": 4,
+   "lum": 129,
+   "contrast": 45.0,
+   "sat": 0.17,
+   "flags": [],
+   "page": 1,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p01.webp",
+   "bbox": null,
+   "match": 1.0
+  },
+  {
+   "id": 51,
+   "file": "assets/accessories/ridge-ventilation-building.webp",
+   "src": "/images/accessories/ridge-ventilation-building.webp",
+   "cat": "accessories",
+   "project": "",
+   "name": "ridge-ventilation-building.webp",
+   "w": 236,
+   "h": 164,
+   "kb": 7,
+   "pages": [
+    "//"
+   ],
+   "pages_n": 1,
+   "lum": 172,
+   "contrast": 47.5,
+   "sat": 0.23,
+   "flags": [
+    "小图"
+   ],
+   "page": 7,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p07.webp",
+   "bbox": [
+    608,
+    300,
+    844,
+    464
+   ],
+   "match": 0.998
+  },
+  {
+   "id": 52,
+   "file": "assets/factory/01-intelligent-welding-robot.webp",
+   "src": "/images/factory/01-intelligent-welding-robot.webp",
+   "cat": "factory",
+   "project": "",
+   "name": "01-intelligent-welding-robot.webp",
+   "w": 307,
+   "h": 190,
+   "kb": 14,
+   "pages": [
+    "//",
+    "/factory/",
+    "/pre-engineered-metal-building-manufacturer/",
+    "/steel-building-kit/"
+   ],
+   "pages_n": 4,
+   "lum": 141,
+   "contrast": 63.2,
+   "sat": 0.19,
+   "flags": [
+    "小图"
+   ],
+   "page": 8,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p08.webp",
+   "bbox": [
+    1499,
+    76,
+    1806,
+    266
+   ],
+   "match": 0.998
+  },
+  {
+   "id": 53,
+   "file": "assets/factory/02-profile-cutting-machine-crop.webp",
+   "src": "/images/factory/02-profile-cutting-machine-crop.webp",
+   "cat": "factory",
+   "project": "",
+   "name": "02-profile-cutting-machine-crop.webp",
+   "w": 252,
+   "h": 193,
+   "kb": 8,
+   "pages": [
+    "//",
+    "/factory/",
+    "/oem-odm/"
+   ],
+   "pages_n": 3,
+   "lum": 112,
+   "contrast": 71.3,
+   "sat": 0.32,
+   "flags": [
+    "小图"
+   ],
+   "page": 8,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p08.webp",
+   "bbox": [
+    1499,
+    378,
+    1806,
+    571
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 54,
+   "file": "assets/factory/03-laser-cutting-machine-crop.webp",
+   "src": "/images/factory/03-laser-cutting-machine-crop.webp",
+   "cat": "factory",
+   "project": "",
+   "name": "03-laser-cutting-machine-crop.webp",
+   "w": 252,
+   "h": 191,
+   "kb": 10,
+   "pages": [
+    "/factory/",
+    "/oem-odm/",
+    "/pre-engineered-metal-building-manufacturer/"
+   ],
+   "pages_n": 3,
+   "lum": 109,
+   "contrast": 63.6,
+   "sat": 0.29,
+   "flags": [
+    "小图"
+   ],
+   "page": 8,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p08.webp",
+   "bbox": [
+    1499,
+    681,
+    1806,
+    872
+   ],
+   "match": 0.999
+  },
+  {
+   "id": 55,
+   "file": "assets/factory/04-large-bending-machine-crop.webp",
+   "src": "/images/factory/04-large-bending-machine-crop.webp",
+   "cat": "factory",
+   "project": "",
+   "name": "04-large-bending-machine-crop.webp",
+   "w": 258,
+   "h": 192,
+   "kb": 8,
+   "pages": [
+    "/factory/"
+   ],
+   "pages_n": 1,
+   "lum": 154,
+   "contrast": 62.7,
+   "sat": 0.13,
+   "flags": [
+    "小图"
+   ],
+   "page": 8,
+   "doc": "STEEL STRUCTURES.pdf",
+   "page_img": "pages/steel_p08.webp",
+   "bbox": [
+    1499,
+    983,
+    1806,
+    1175
+   ],
+   "match": 0.999
+  }
+ ],
+ "pages_dir": "pages/"
+}

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>prengineeredmetalbuilding.com · 在用素材审核</title>
+<style>
+:root{--ink:#0f172a;--muted:#5b6b7f;--line:#e2e8f0;--accent:#1746a2;--accent2:#409eff;--warn:#ea5b0b;--ok:#0f9d58;--soft:#f6f8fb}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 90px}
+header.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+header.top .in{max-width:1180px;margin:0 auto;padding:12px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:700}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.top .stats{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:4px 12px;font-size:12.5px;color:var(--muted)}
+.pill b{color:var(--ink)}
+h1{font-size:20px;margin:22px 0 6px}
+p.lead{color:var(--muted);margin:0 0 14px;font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 16px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;font-size:13.5px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.export{margin-left:auto;display:flex;gap:8px}
+.export button{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:7px 14px;font-size:13.5px;cursor:pointer}
+.export button.ghost{background:#fff;color:var(--accent)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 18px;border-radius:10px;font-size:13.5px;z-index:200;opacity:0;pointer-events:none;transition:.2s}
+.toast.on{opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:pointer;display:flex;flex-direction:column;transition:.15s}
+.card:hover{border-color:var(--accent);box-shadow:0 10px 24px rgba(15,23,42,.08)}
+.card .im{position:relative;aspect-ratio:16/10;background:#f1f5f9;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:contain}
+.card .no{position:absolute;left:8px;top:8px;background:#0f172a;color:#fff;font-size:12px;font-weight:700;padding:1px 7px;border-radius:6px}
+.card .mk{position:absolute;right:8px;top:8px;font-size:11px;padding:1px 7px;border-radius:6px;color:#fff}
+.card .tx{padding:8px 10px 10px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line)}
+.card .tx b{display:block;color:var(--ink);font-size:13px;word-break:break-all}
+.flags{display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}
+.flag{font-size:11px;padding:1px 6px;border-radius:4px;background:#fff3ea;color:#b84304;border:1px solid #f6d3b6}
+.flag.red{background:#fee;color:#b00;border-color:#f3c4c4}
+.flag.grey{background:#f1f5f9;color:#5b6b7f;border-color:#dfe6ef}
+.done-keep{background:var(--ok)}.done-swap{background:var(--warn)}.done-del{background:#b91c1c}.done-hold{background:#6b7280}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(8,15,30,.94);z-index:100;display:none;flex-direction:column}
+.lb.on{display:flex}
+.lb .bar{display:flex;gap:10px;align-items:center;padding:10px 14px;color:#fff;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.12)}
+.lb .bar .t{font-weight:600}
+.lb .bar .sp{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.lb .bar button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:6px 12px;font-size:13px;cursor:pointer}
+.lb .bar button.act{background:var(--accent);border-color:var(--accent)}
+.lb .stage{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;padding:18px}
+.lb .stage img{max-width:100%;max-height:100%;image-rendering:auto}
+.lb .stage.zoom{display:block;text-align:center}
+.lb .stage.zoom img{max-width:none;max-height:none;width:auto;height:auto}
+/* editor */
+.ed{position:fixed;inset:0;z-index:120;background:#07101f;display:none;flex-direction:column}
+.ed.on{display:flex}
+.edbar{display:flex;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.14);color:#fff;flex-wrap:wrap}
+.edbar .sp{margin-left:auto;display:flex;gap:8px}
+.edbar button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:8px;padding:6px 12px;font-size:13px;cursor:pointer}
+.edbar button.primary{background:var(--accent2);border-color:var(--accent2);color:#06122b;font-weight:600}
+.edstage{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;padding:14px}
+.edwrap{position:relative;display:inline-block;cursor:crosshair;touch-action:none}
+.edwrap img{display:block;max-width:100%;max-height:calc(100vh - 190px);user-select:none;pointer-events:none}
+.edbox{position:absolute;border:2px dashed #ffb347;background:rgba(255,179,71,.12);box-shadow:0 0 0 9999px rgba(4,10,22,.5);pointer-events:none}
+.edfoot{padding:10px 14px;color:#a9bcd8;font-size:12.5px;border-top:1px solid rgba(255,255,255,.14)}
+.pwrap{position:relative;display:inline-block;max-width:100%}
+.pwrap img{display:block;max-width:100%;max-height:calc(100vh - 240px);width:auto}
+#pgbox{position:absolute;border:3px solid #ea5b0b;background:rgba(234,91,11,.16);box-shadow:0 0 0 9999px rgba(4,10,22,.55);pointer-events:none}
+.lb .info{padding:12px 16px;background:#0b1930;color:#c9d8ee;font-size:13px;border-top:1px solid rgba(255,255,255,.12)}
+.lb .info b{color:#fff}
+.lb .info .pages{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.lb .info .pages a{color:#9fc3ff;text-decoration:none;border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:1px 8px;font-size:12px}
+.note{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.note input{flex:1;min-width:200px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:8px;padding:8px 10px;font-size:13px}
+.note select{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:8px;padding:8px 10px;font-size:13px}
+.note button{background:var(--accent2);border:0;color:#06122b;font-weight:600;border-radius:8px;padding:8px 14px;cursor:pointer}
+footer.help{margin-top:26px;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:13px}
+footer.help code{background:var(--soft);padding:1px 6px;border-radius:4px}
+@media(max-width:640px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .top .stats{display:none}
+  .lb .bar{padding:8px 10px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <div class="brand">素材审核 · PEMB 预览站<small>prengineeredmetalbuilding.com / 当前在用图片</small></div>
+    <div class="stats">
+      <span class="pill">共 <b id="s-total">–</b> 张</span>
+      <span class="pill">小图 <b id="s-small">–</b></span>
+      <span class="pill">含品牌 <b id="s-brand">–</b></span>
+      <span class="pill">已批注 <b id="s-marked">–</b></span>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <h1>哪些图不好，直接回编号就行</h1>
+  <p class="lead">点任意一张看大图（可 1:1 看真实像素），下方能标记「保留 / 换掉 / 删掉 / 待定」并写一句话。标完点「导出批注」，把文件发我就行；或者直接回复编号（例：<code>12、17 换，31 删</code>）。</p>
+  <div class="filters">
+    <button class="chip on" data-f="all">全部</button>
+    <button class="chip" data-f="small">小图 &lt;600px</button>
+    <button class="chip" data-f="brand">含品牌/招牌</button>
+    <button class="chip" data-f="grey">偏灰/无色</button>
+    <button class="chip" data-f="wide">超宽横图</button>
+    <button class="chip" data-f="marked">已批注</button>
+    <button class="chip" id="sortpage" title="按画册页排序">按原页排序</button>
+    <div class="export">
+      <button id="btn-copy">复制修改码</button>
+      <button id="btn-export">导出批注</button>
+      <button class="ghost" id="btn-clear">清空</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <footer class="help">
+    标记只存在这台浏览器（localStorage），刷新不丢；换设备请导出。<br>
+    说明：小图 = 原图宽度不足 600px，用在卡片/大图上会发糊；含品牌/招牌 = 画面里能看出客户或第三方品牌，按你的口径目前保留。<br>
+    来源：全部裁自 <b>STEEL STRUCTURES.pdf</b>（共 23 页，110 dpi 原生渲染）。卡片上的 <b>PDF pNN</b> 就是 PDF 页码，点开大图后按「看原页」能看到整页原图和橙色裁切框。
+  </footer>
+</div>
+
+<div class="ed" id="ed">
+  <div class="edbar">
+    <b id="ed-title">重截</b>
+    <span id="ed-dims" style="color:#9fb3cd;font-size:13px"></span>
+    <div class="sp">
+      <button id="ed-full">整页</button>
+      <button id="ed-reset">还原原框</button>
+      <button id="ed-clear">清除重截</button>
+      <button class="primary" id="ed-save">保存重截</button>
+      <button id="ed-cancel">取消</button>
+    </div>
+  </div>
+  <div class="edstage" id="edstage">
+    <div class="edwrap" id="edwrap"><img id="edimg" alt=""><div class="edbox" id="edbox" style="display:none"></div></div>
+  </div>
+  <div class="edfoot" id="edfoot">在整页原图上拖拽框出「要保留的区域」——新图 = 框内区域的原生分辨率（不是放大）。松开后点「保存重截」。</div>
+</div>
+
+<div class="lb" id="lb">
+  <div class="bar">
+    <span class="t" id="lb-title"></span>
+    <div class="sp">
+      <button id="lb-zoom">1:1</button>
+      <button id="lb-page">看原页</button>
+      <button id="lb-edit">改图</button>
+      <button id="lb-prev">← 上一张</button>
+      <button id="lb-next">下一张 →</button>
+      <button id="lb-close">关闭</button>
+    </div>
+  </div>
+  <div class="stage" id="lb-stage"><img id="lb-img" alt=""></div>
+  <div class="stage" id="lb-pagewrap" style="display:none"><div class="pwrap"><img id="pg-img" alt=""><div id="pgbox"></div></div></div>
+  <div class="info" id="lb-info"></div>
+</div>
+
+<script>
+var DATA=[], STATE={}, FILTER='all', IDX=-1, BYPAGE=false;
+var PAGEIMG={};
+function loadPage(url, cb){
+  var im=PAGEIMG[url];
+  if(im){ if(im.complete&&im.naturalWidth) cb(im); else im.addEventListener('load',function(){cb(im);}); return; }
+  im=new Image(); im.onload=function(){cb(im);}; im.src=url; PAGEIMG[url]=im;
+}
+function cropDataURL(im, b, maxW){
+  var w=Math.max(1,b[2]-b[0]), h=Math.max(1,b[3]-b[1]);
+  var s=Math.min(1, maxW/w);
+  var c=document.createElement('canvas'); c.width=Math.round(w*s); c.height=Math.round(h*s);
+  c.getContext('2d').drawImage(im, b[0],b[1],w,h, 0,0,c.width,c.height);
+  return c.toDataURL('image/jpeg', 0.88);
+}
+var ED={on:false,id:null,img:null,box:null,drag:null,start:null};
+var LABEL={keep:'保留', swap:'换掉', del:'删掉', hold:'待定'};
+function load(){ try{ STATE=JSON.parse(localStorage.getItem('pemb_review')||'{}'); }catch(e){ STATE={}; } }
+function save(){ localStorage.setItem('pemb_review', JSON.stringify(STATE)); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
+
+function matcher(it){
+  var mk=STATE[it.id]&&STATE[it.id].mark;
+  if(FILTER==='all') return true;
+  if(FILTER==='marked') return !!mk;
+  if(FILTER==='small') return it.w<600;
+  if(FILTER==='brand') return it.flags.indexOf('含第三方品牌/招牌')>=0;
+  if(FILTER==='grey') return it.flags.indexOf('偏灰/低对比')>=0 || it.flags.indexOf('近乎无色')>=0;
+  if(FILTER==='wide') return it.flags.indexOf('超宽横图')>=0;
+  return true;
+}
+function flagCls(f){
+  if(f==='小图') return 'flag';
+  if(f==='含第三方品牌/招牌') return 'flag red';
+  return 'flag grey';
+}
+function render(){
+  var g=document.getElementById('grid'); g.innerHTML='';
+  var shown=DATA.filter(matcher);
+  if(BYPAGE) shown=shown.slice().sort(function(a,b){ return (a.page||999)-(b.page||999) || a.id-b.id; });
+  shown.forEach(function(it){
+    var mk=STATE[it.id]&&STATE[it.id].mark;
+    var rc=STATE[it.id]&&STATE[it.id].recrop;
+    var d=document.createElement('div'); d.className='card'; d.onclick=function(){ open(it.id); };
+    d.innerHTML='<div class="im"><img src="'+it.file+'" loading="lazy" alt=""><span class="no">'+it.id+'</span>'+
+      (mk?'<span class="mk done-'+mk+'">'+(rc?'已重截':LABEL[mk])+'</span>':'')+'</div>'+
+      '<div class="tx"><b>'+esc(it.project||it.cat)+' / '+esc(it.name)+'</b>'+
+      (rc?('<b style="color:#1746a2">'+Math.round(rc[2]-rc[0])+'×'+Math.round(rc[3]-rc[1])+'</b>(原 '+it.w+'×'+it.h+')') : (it.w+'×'+it.h))+
+      ' · '+it.kb+' KB · '+it.pages_n+' 页在用'+
+      (it.page?' · <b style="color:#1746a2">PDF p'+it.page+'</b>':'')+
+      '<div class="flags">'+it.flags.map(function(f){return '<span class="'+flagCls(f)+'">'+esc(f)+'</span>';}).join('')+'</div></div>';
+    g.appendChild(d);
+    if(rc && it.page_img){
+      (function(el, item, box){
+        loadPage(item.page_img, function(im){
+          var img=el.querySelector('img');
+          if(img && im.naturalWidth) img.src=cropDataURL(im, box, 520);
+        });
+      })(d, it, rc);
+    }
+  });
+  document.getElementById('s-total').textContent=DATA.length;
+  document.getElementById('s-small').textContent=DATA.filter(function(i){return i.w<600;}).length;
+  document.getElementById('s-brand').textContent=DATA.filter(function(i){return i.flags.indexOf('含第三方品牌/招牌')>=0;}).length;
+  document.getElementById('s-marked').textContent=Object.keys(STATE).length;
+}
+function findIndex(id){ for(var i=0;i<DATA.length;i++) if(DATA[i].id===id) return i; return -1; }
+var PAGE_ON=false;
+function showPage(on){
+  PAGE_ON=!!on;
+  var st=document.getElementById('lb-stage'), pw=document.getElementById('lb-pagewrap');
+  st.style.display=PAGE_ON?'none':'flex';
+  pw.style.display=PAGE_ON?'flex':'none';
+  document.getElementById('lb-page').classList.toggle('act',PAGE_ON);
+  document.getElementById('lb-zoom').classList.toggle('act',!PAGE_ON&&document.getElementById('lb-stage').classList.contains('zoom')&&false);
+}
+function layoutPage(it){
+  var img=document.getElementById('pg-img'), box=document.getElementById('pgbox');
+  if(!it.page_img){ box.style.display='none'; return; }
+  img.onload=function(){
+    if(it.bbox&&img.naturalWidth){
+      var W=img.naturalWidth, H=img.naturalHeight;
+      box.style.display='block';
+      box.style.left=(it.bbox[0]/W*100)+'%';
+      box.style.top=(it.bbox[1]/H*100)+'%';
+      box.style.width=((it.bbox[2]-it.bbox[0])/W*100)+'%';
+      box.style.height=((it.bbox[3]-it.bbox[1])/H*100)+'%';
+    } else { box.style.display='none'; }
+  };
+  img.src=it.page_img;
+}
+function open(id){
+  IDX=findIndex(id); if(IDX<0) return;
+  var it=DATA[IDX];
+  showPage(false);
+  layoutPage(it);
+  var lb=document.getElementById('lb'); lb.classList.add('on');
+  document.getElementById('lb-title').textContent='#'+it.id+' · '+(it.project||it.cat)+' / '+it.name;
+  var img=document.getElementById('lb-img'); img.src=it.file;
+  var _rc=STATE[it.id]&&STATE[it.id].recrop;
+  if(_rc && it.page_img){
+    loadPage(it.page_img, function(pim){ if(IDX>=0&&DATA[IDX]&&DATA[IDX].id===it.id) img.src=cropDataURL(pim,_rc,2400); });
+  }
+  var st=document.getElementById('lb-stage'); st.classList.remove('zoom');
+  document.getElementById('lb-zoom').classList.remove('act');
+  var stt=STATE[it.id]||{};
+  document.getElementById('lb-info').innerHTML=
+    '<b>'+((_rc)?(Math.round(_rc[2]-_rc[0])+' × '+Math.round(_rc[3]-_rc[1])+' px（重截后，原 '+it.w+'×'+it.h+'）'):(it.w+' × '+it.h+' px'))+'</b> · '+it.kb+' KB · 用在 '+it.pages_n+' 个页面 · 亮度 '+it.lum+' · 对比 '+it.contrast+' · 饱和 '+it.sat+
+    (it.flags.length?' · 标记：'+it.flags.join('、'):'')+
+    (it.page?('<div style="margin-top:6px">来源：<b>'+it.doc+'</b> 第 '+it.page+' 页'+(it.bbox?'（红框位置）':'（未定位到框）')+'</div>'):'')+
+    '<div class="pages">'+it.pages.map(function(p){return '<a target="_blank" href="https://tomcgj-hash.github.io/pemb-preview'+p+'">'+p+'</a>';}).join('')+'</div>'+
+    '<div class="note">'+
+      '<select id="nk">'+['keep','swap','del','hold'].map(function(k){return '<option value="'+k+'"'+(stt.mark===k?' selected':'')+'>'+LABEL[k]+'</option>';}).join('')+'</select>'+
+      '<input id="nt" placeholder="一句话说明（比如：太糊 / 换实拍 / 这张不要）" value="'+esc(stt.note||'')+'">'+
+      '<button id="nsave">保存</button>'+
+    '</div>';
+  document.getElementById('nsave').onclick=function(){
+    var k=document.getElementById('nk').value, n=document.getElementById('nt').value;
+    STATE[it.id]={mark:k, note:n, ts:Date.now()}; save(); render(); close();
+  };
+}
+function close(){ document.getElementById('lb').classList.remove('on'); }
+function step(d){
+  var vis=DATA.filter(matcher); if(!vis.length) return;
+  var cur=DATA[IDX]; var vi=vis.findIndex(function(x){return x.id===cur.id;});
+  var n=(vi+d+vis.length)%vis.length; open(vis[n].id);
+}
+// ---------- editor: recrop from the original page ----------
+function edShowBox(b){
+  var box=document.getElementById('edbox');
+  if(!b){ box.style.display='none'; document.getElementById('ed-dims').textContent=''; return; }
+  var img=document.getElementById('edimg');
+  var W=img.naturalWidth||1, H=img.naturalHeight||1;
+  var r=img.getBoundingClientRect(), wrap=document.getElementById('edwrap').getBoundingClientRect();
+  var sx=r.width/W, sy=r.height/H;
+  box.style.display='block';
+  box.style.left=((r.left-wrap.left)+b[0]*sx)+'px';
+  box.style.top=((r.top-wrap.top)+b[1]*sy)+'px';
+  box.style.width=Math.max(2,(b[2]-b[0])*sx)+'px';
+  box.style.height=Math.max(2,(b[3]-b[1])*sy)+'px';
+  document.getElementById('ed-dims').textContent='新图 '+Math.round(b[2]-b[0])+'×'+Math.round(b[3]-b[1])+' px';
+}
+function edOpen(it){
+  if(!it.page_img){ alert('这张没有原页'); return; }
+  ED.on=true; ED.id=it.id; ED.orig=(it.bbox||[0,0,1871,1261]).slice();
+  var ed=document.getElementById('ed'); ed.classList.add('on');
+  document.getElementById('ed-title').textContent='重截 #'+it.id+' · '+(it.project||it.cat)+' / '+it.name;
+  var img=document.getElementById('edimg');
+  document.getElementById('edfoot').textContent='原页加载中…';
+  img.onerror=function(){ document.getElementById('edfoot').textContent='原页图片加载失败，请刷新重试'; };
+  img.onload=function(){
+    document.getElementById('edfoot').textContent='在整页原图上拖拽框出「要保留的区域」——新图 = 框内区域的原生分辨率（不是放大）。松开后点「保存重截」。';
+    edShowBox(ED.cur||ED.orig);
+  };
+  img.src=it.page_img;
+  ED.cur=(it.bbox||[0,0,1871,1261]).slice();
+}
+function edClose(){
+  ED.on=false; document.getElementById('ed').classList.remove('on');
+}
+function edToNat(e){
+  var img=document.getElementById('edimg'), r=img.getBoundingClientRect();
+  if(!img.naturalWidth||!r.width) return null;
+  return [Math.max(0,Math.min(img.naturalWidth,(e.clientX-r.left)*img.naturalWidth/r.width)),
+          Math.max(0,Math.min(img.naturalHeight,(e.clientY-r.top)*img.naturalHeight/r.height))];
+}
+function edBind(){
+  var wrap=document.getElementById('edwrap');
+  wrap.addEventListener('pointerdown',function(e){
+    if(!ED.on) return;
+    wrap.setPointerCapture(e.pointerId);
+    var p=edToNat(e); if(!p) return;
+    ED.start=p; ED.drag=true; ED.cur=[p[0],p[1],p[0],p[1]];
+    edShowBox(ED.cur);
+  });
+  wrap.addEventListener('pointermove',function(e){
+    if(!ED.drag) return;
+    var p=edToNat(e), s=ED.start;
+    if(!p) return;
+    ED.cur=[Math.min(s[0],p[0]),Math.min(s[1],p[1]),Math.max(s[0],p[0]),Math.max(s[1],p[1])];
+    edShowBox(ED.cur);
+  });
+  wrap.addEventListener('pointerup',function(){ ED.drag=false; });
+  window.addEventListener('resize',function(){ if(ED.on) edShowBox(ED.cur); });
+}
+edBind();
+document.getElementById('ed-reset').onclick=function(){ ED.cur=ED.orig.slice(); edShowBox(ED.cur); };
+document.getElementById('ed-full').onclick=function(){
+  var img=document.getElementById('edimg');
+  ED.cur=[0,0,img.naturalWidth,img.naturalHeight]; edShowBox(ED.cur);
+};
+document.getElementById('ed-clear').onclick=function(){
+  var it=DATA[findIndex(ED.id)];
+  if(STATE[ED.id]){ delete STATE[ED.id].recrop; if(STATE[ED.id].mark==='swap'&&!STATE[ED.id].note) delete STATE[ED.id]; save(); }
+  if(it&&it._orig) it.bbox=it._orig.slice();
+  edClose(); render();
+};
+document.getElementById('ed-cancel').onclick=function(){ edClose(); };
+document.getElementById('ed-save').onclick=function(){
+  if(!ED.cur || ED.cur.some(function(v){return !isFinite(v);})){ alert('原页还没加载完，请稍后再试'); return; }
+  var b=ED.cur.map(function(v){return Math.round(v);});
+  if(b[2]-b[0]<60||b[3]-b[1]<60){ alert('框太小了'); return; }
+  var st=STATE[ED.id]||{};
+  st.recrop=b; if(!st.mark) st.mark='swap';
+  STATE[ED.id]=st; save(); edClose(); render();
+  var it=DATA[findIndex(ED.id)];
+  if(it){ it.bbox=b; it.pending=true; }
+  alert('已保存重截框（'+ (b[2]-b[0]) +'×'+ (b[3]-b[1]) +' px）\n点「导出修改包」发给建站助手即可应用。');
+};
+document.getElementById('lb-edit').onclick=function(){
+  var it=DATA[IDX]; if(!it) return; edOpen(it);
+};
+
+document.getElementById('lb-page').onclick=function(){
+  var it=DATA[IDX]; if(!it||!it.page_img){ alert('这张没有定位到原页'); return; }
+  showPage(!PAGE_ON);
+};
+document.getElementById('lb-close').onclick=close;
+document.getElementById('lb-prev').onclick=function(){step(-1);};
+document.getElementById('lb-next').onclick=function(){step(1);};
+document.getElementById('lb-zoom').onclick=function(){
+  var st=document.getElementById('lb-stage'); st.classList.toggle('zoom');
+  this.classList.toggle('act');
+};
+document.addEventListener('keydown',function(e){
+  if(!document.getElementById('lb').classList.contains('on')) return;
+  if(e.key==='Escape') close();
+  if(e.key==='ArrowRight') step(1);
+  if(e.key==='ArrowLeft') step(-1);
+});
+document.querySelectorAll('.chip').forEach(function(c){
+  c.onclick=function(){
+    document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');});
+    c.classList.add('on'); FILTER=c.getAttribute('data-f'); render();
+  };
+});
+document.getElementById('sortpage').onclick=function(){
+  BYPAGE=!BYPAGE; this.classList.toggle('on',BYPAGE); render();
+};
+function toast(msg){
+  var el=document.getElementById('toast');
+  if(!el){ el=document.createElement('div'); el.id='toast'; el.className='toast'; document.body.appendChild(el); }
+  el.textContent=msg; el.classList.add('on');
+  clearTimeout(window.__tt); window.__tt=setTimeout(function(){ el.classList.remove('on'); }, 2200);
+}
+function buildCompact(){
+  var o={};
+  Object.keys(STATE).forEach(function(k){
+    var s=STATE[k]; o[k]={m:s.mark||'', n:s.note||'', r:s.recrop||null};
+  });
+  return JSON.stringify(o);
+}
+document.getElementById('btn-copy').onclick=function(){
+  var txt=buildCompact();
+  function done(ok){
+    if(ok){ toast('已复制修改码（'+Object.keys(STATE).length+' 条），直接粘贴到对话里发送'); return; }
+    var m=document.createElement('div');
+    m.style.cssText='position:fixed;inset:0;z-index:210;background:rgba(6,14,28,.85);display:flex;align-items:center;justify-content:center;padding:20px';
+    m.innerHTML='<div style="background:#fff;color:#0f172a;border-radius:12px;padding:18px;max-width:640px;width:100%"><b>复制下面这串修改码发给我</b><p style="font-size:13px;color:#5b6b7f;margin:6px 0 10px">长按全选 → 复制</p><textarea id="codeta" style="width:100%;height:140px;font:13px monospace;padding:8px;border:1px solid #cbd5e1;border-radius:8px"></textarea><div style="text-align:right;margin-top:10px"><button id="codeclose" style="border:1px solid #cbd5e1;background:#fff;border-radius:8px;padding:7px 14px;cursor:pointer">关闭</button></div></div>';
+    document.body.appendChild(m);
+    var ta=m.querySelector('#codeta'); ta.value=txt; ta.focus(); ta.select();
+    m.querySelector('#codeclose').onclick=function(){ m.remove(); };
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){done(true);},function(){
+      var ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select();
+      done(document.execCommand('copy')); ta.remove();
+    });
+  } else {
+    var ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select();
+    done(document.execCommand('copy')); ta.remove();
+  }
+};
+document.getElementById('btn-export').onclick=function(){
+  var out={site:'prengineeredmetalbuilding.com', exported_at:new Date().toISOString(), marks:{}};
+  Object.keys(STATE).forEach(function(k){
+    var it=DATA.filter(function(x){return String(x.id)===String(k);})[0]||{};
+    out.marks[k]={mark:STATE[k].mark, note:STATE[k].note, src:it.src||'', recrop:STATE[k].recrop||null, page:it.page||null};
+  });
+  var blob=new Blob([JSON.stringify(out,null,1)],{type:'application/json'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='pemb-review-notes.json'; a.click();
+};
+document.getElementById('btn-clear').onclick=function(){
+  if(!confirm('清空所有批注？')) return;
+  STATE={}; save(); render();
+};
+load();
+fetch('data.json').then(function(r){return r.json();}).then(function(d){
+  DATA=d.items||[];
+  DATA.forEach(function(it){ it._orig=it.bbox?it.bbox.slice():null; });
+  render();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# prengineeredmetalbuilding.com
+> Pre-engineered metal building supplier for warehouses, workshops, hangars, showrooms, supermarkets and agricultural sheds.
+> Portal frame, steel frame, truss and space frame systems; EN 1090 CE and EXC-3.
+
+## Core pages
+- /steel-structure-building/: steel structure buildings
+- /steel-warehouse/: steel warehouses
+- /steel-workshop/: steel workshops
+- /steel-hangar/: steel hangars
+- /steel-building-kit/: steel building kits
+- /pre-engineered-metal-building-price/: price per square metre
+- /wall-panels/: metal wall panels
+- /roof-purlins/: roof purlins
+
+## Frame families
+RS1 50 m · SS 60 m · CS 100 m · MS1 150 m · MS2 200 m · MS3 400 m (practical building width)
+
+## Scope
+We do not sell carports, mini storage, container homes, residential steel houses, steel bridges or high-rise steel structures.
